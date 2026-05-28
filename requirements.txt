@@ -1,0 +1,10 @@
+ultralytics
+transformers
+torch
+torchvision
+faiss-cpu
+streamlit
+pandas
+numpy
+pillow
+requests

@@ -1,0 +1,1127 @@
+[
+    {
+        "faiss_id": 0,
+        "sku": "AIR-AC-A318",
+        "part_id": 20,
+        "name": "ACDelco Gold Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-AC-A318_1.jpg",
+        "filename": "AIR-AC-A318_1.jpg"
+    },
+    {
+        "faiss_id": 1,
+        "sku": "AIR-AC-A318",
+        "part_id": 20,
+        "name": "ACDelco Gold Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-AC-A318_2.jpg",
+        "filename": "AIR-AC-A318_2.jpg"
+    },
+    {
+        "faiss_id": 2,
+        "sku": "AIR-AC-A318",
+        "part_id": 20,
+        "name": "ACDelco Gold Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-AC-A318_3.jpg",
+        "filename": "AIR-AC-A318_3.jpg"
+    },
+    {
+        "faiss_id": 3,
+        "sku": "AIR-AC-A318",
+        "part_id": 20,
+        "name": "ACDelco Gold Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-AC-A318_4.jpg",
+        "filename": "AIR-AC-A318_4.jpg"
+    },
+    {
+        "faiss_id": 4,
+        "sku": "AIR-AC-A318",
+        "part_id": 20,
+        "name": "ACDelco Gold Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-AC-A318_5.jpg",
+        "filename": "AIR-AC-A318_5.jpg"
+    },
+    {
+        "faiss_id": 5,
+        "sku": "AIR-EP-GP07",
+        "part_id": 19,
+        "name": "Premium Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-EP-GP07_1.jpg",
+        "filename": "AIR-EP-GP07_1.jpg"
+    },
+    {
+        "faiss_id": 6,
+        "sku": "AIR-EP-GP07",
+        "part_id": 19,
+        "name": "Premium Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-EP-GP07_2.jpg",
+        "filename": "AIR-EP-GP07_2.jpg"
+    },
+    {
+        "faiss_id": 7,
+        "sku": "AIR-EP-GP07",
+        "part_id": 19,
+        "name": "Premium Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-EP-GP07_3.jpg",
+        "filename": "AIR-EP-GP07_3.jpg"
+    },
+    {
+        "faiss_id": 8,
+        "sku": "AIR-EP-GP07",
+        "part_id": 19,
+        "name": "Premium Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-EP-GP07_4.jpg",
+        "filename": "AIR-EP-GP07_4.jpg"
+    },
+    {
+        "faiss_id": 9,
+        "sku": "AIR-EP-GP07",
+        "part_id": 19,
+        "name": "Premium Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-EP-GP07_5.jpg",
+        "filename": "AIR-EP-GP07_5.jpg"
+    },
+    {
+        "faiss_id": 10,
+        "sku": "AIR-FR-1016",
+        "part_id": 18,
+        "name": "Extra Guard Rigid Panel Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-FR-1016_1.jpg",
+        "filename": "AIR-FR-1016_1.jpg"
+    },
+    {
+        "faiss_id": 11,
+        "sku": "AIR-FR-1016",
+        "part_id": 18,
+        "name": "Extra Guard Rigid Panel Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-FR-1016_2.jpg",
+        "filename": "AIR-FR-1016_2.jpg"
+    },
+    {
+        "faiss_id": 12,
+        "sku": "AIR-FR-1016",
+        "part_id": 18,
+        "name": "Extra Guard Rigid Panel Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-FR-1016_3.jpg",
+        "filename": "AIR-FR-1016_3.jpg"
+    },
+    {
+        "faiss_id": 13,
+        "sku": "AIR-FR-1016",
+        "part_id": 18,
+        "name": "Extra Guard Rigid Panel Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-FR-1016_4.jpg",
+        "filename": "AIR-FR-1016_4.jpg"
+    },
+    {
+        "faiss_id": 14,
+        "sku": "AIR-FR-1016",
+        "part_id": 18,
+        "name": "Extra Guard Rigid Panel Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-FR-1016_5.jpg",
+        "filename": "AIR-FR-1016_5.jpg"
+    },
+    {
+        "faiss_id": 15,
+        "sku": "AIR-KN-3323",
+        "part_id": 17,
+        "name": "Reusable Performance Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-KN-3323_1.jpg",
+        "filename": "AIR-KN-3323_1.jpg"
+    },
+    {
+        "faiss_id": 16,
+        "sku": "AIR-KN-3323",
+        "part_id": 17,
+        "name": "Reusable Performance Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-KN-3323_2.jpg",
+        "filename": "AIR-KN-3323_2.jpg"
+    },
+    {
+        "faiss_id": 17,
+        "sku": "AIR-KN-3323",
+        "part_id": 17,
+        "name": "Reusable Performance Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-KN-3323_3.jpg",
+        "filename": "AIR-KN-3323_3.jpg"
+    },
+    {
+        "faiss_id": 18,
+        "sku": "AIR-KN-3323",
+        "part_id": 17,
+        "name": "Reusable Performance Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-KN-3323_4.jpg",
+        "filename": "AIR-KN-3323_4.jpg"
+    },
+    {
+        "faiss_id": 19,
+        "sku": "AIR-KN-3323",
+        "part_id": 17,
+        "name": "Reusable Performance Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-KN-3323_5.jpg",
+        "filename": "AIR-KN-3323_5.jpg"
+    },
+    {
+        "faiss_id": 20,
+        "sku": "AIR-WX-4901",
+        "part_id": 16,
+        "name": "Premium Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-WX-4901_1.jpg",
+        "filename": "AIR-WX-4901_1.jpg"
+    },
+    {
+        "faiss_id": 21,
+        "sku": "AIR-WX-4901",
+        "part_id": 16,
+        "name": "Premium Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-WX-4901_2.jpg",
+        "filename": "AIR-WX-4901_2.jpg"
+    },
+    {
+        "faiss_id": 22,
+        "sku": "AIR-WX-4901",
+        "part_id": 16,
+        "name": "Premium Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-WX-4901_3.jpg",
+        "filename": "AIR-WX-4901_3.jpg"
+    },
+    {
+        "faiss_id": 23,
+        "sku": "AIR-WX-4901",
+        "part_id": 16,
+        "name": "Premium Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-WX-4901_4.jpg",
+        "filename": "AIR-WX-4901_4.jpg"
+    },
+    {
+        "faiss_id": 24,
+        "sku": "AIR-WX-4901",
+        "part_id": 16,
+        "name": "Premium Engine Air Filter",
+        "category": "air_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\air_filter\\AIR-WX-4901_5.jpg",
+        "filename": "AIR-WX-4901_5.jpg"
+    },
+    {
+        "faiss_id": 25,
+        "sku": "BRK-AK-ACT9",
+        "part_id": 11,
+        "name": "ProACT Ultra-Premium Ceramic Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-AK-ACT9_1.jpg",
+        "filename": "BRK-AK-ACT9_1.jpg"
+    },
+    {
+        "faiss_id": 26,
+        "sku": "BRK-AK-ACT9",
+        "part_id": 11,
+        "name": "ProACT Ultra-Premium Ceramic Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-AK-ACT9_2.jpg",
+        "filename": "BRK-AK-ACT9_2.jpg"
+    },
+    {
+        "faiss_id": 27,
+        "sku": "BRK-AK-ACT9",
+        "part_id": 11,
+        "name": "ProACT Ultra-Premium Ceramic Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-AK-ACT9_3.jpg",
+        "filename": "BRK-AK-ACT9_3.jpg"
+    },
+    {
+        "faiss_id": 28,
+        "sku": "BRK-AK-ACT9",
+        "part_id": 11,
+        "name": "ProACT Ultra-Premium Ceramic Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-AK-ACT9_4.jpg",
+        "filename": "BRK-AK-ACT9_4.jpg"
+    },
+    {
+        "faiss_id": 29,
+        "sku": "BRK-AK-ACT9",
+        "part_id": 11,
+        "name": "ProACT Ultra-Premium Ceramic Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-AK-ACT9_5.jpg",
+        "filename": "BRK-AK-ACT9_5.jpg"
+    },
+    {
+        "faiss_id": 30,
+        "sku": "BRK-BM-P830",
+        "part_id": 13,
+        "name": "Premium Ceramic Low-Dust Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-BM-P830_1.jpg",
+        "filename": "BRK-BM-P830_1.jpg"
+    },
+    {
+        "faiss_id": 31,
+        "sku": "BRK-BM-P830",
+        "part_id": 13,
+        "name": "Premium Ceramic Low-Dust Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-BM-P830_2.jpg",
+        "filename": "BRK-BM-P830_2.jpg"
+    },
+    {
+        "faiss_id": 32,
+        "sku": "BRK-BM-P830",
+        "part_id": 13,
+        "name": "Premium Ceramic Low-Dust Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-BM-P830_3.jpg",
+        "filename": "BRK-BM-P830_3.jpg"
+    },
+    {
+        "faiss_id": 33,
+        "sku": "BRK-BM-P830",
+        "part_id": 13,
+        "name": "Premium Ceramic Low-Dust Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-BM-P830_4.jpg",
+        "filename": "BRK-BM-P830_4.jpg"
+    },
+    {
+        "faiss_id": 34,
+        "sku": "BRK-BM-P830",
+        "part_id": 13,
+        "name": "Premium Ceramic Low-Dust Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-BM-P830_5.jpg",
+        "filename": "BRK-BM-P830_5.jpg"
+    },
+    {
+        "faiss_id": 35,
+        "sku": "BRK-BS-BP12",
+        "part_id": 12,
+        "name": "QuietCast Premium Ceramic Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-BS-BP12_1.jpg",
+        "filename": "BRK-BS-BP12_1.jpg"
+    },
+    {
+        "faiss_id": 36,
+        "sku": "BRK-BS-BP12",
+        "part_id": 12,
+        "name": "QuietCast Premium Ceramic Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-BS-BP12_2.jpg",
+        "filename": "BRK-BS-BP12_2.jpg"
+    },
+    {
+        "faiss_id": 37,
+        "sku": "BRK-BS-BP12",
+        "part_id": 12,
+        "name": "QuietCast Premium Ceramic Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-BS-BP12_3.jpg",
+        "filename": "BRK-BS-BP12_3.jpg"
+    },
+    {
+        "faiss_id": 38,
+        "sku": "BRK-BS-BP12",
+        "part_id": 12,
+        "name": "QuietCast Premium Ceramic Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-BS-BP12_4.jpg",
+        "filename": "BRK-BS-BP12_4.jpg"
+    },
+    {
+        "faiss_id": 39,
+        "sku": "BRK-BS-BP12",
+        "part_id": 12,
+        "name": "QuietCast Premium Ceramic Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-BS-BP12_5.jpg",
+        "filename": "BRK-BS-BP12_5.jpg"
+    },
+    {
+        "faiss_id": 40,
+        "sku": "BRK-PS-Z23E",
+        "part_id": 15,
+        "name": "Z23 Evolution Sport Carbon-Fiber Ceramic Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-PS-Z23E_1.jpg",
+        "filename": "BRK-PS-Z23E_1.jpg"
+    },
+    {
+        "faiss_id": 41,
+        "sku": "BRK-PS-Z23E",
+        "part_id": 15,
+        "name": "Z23 Evolution Sport Carbon-Fiber Ceramic Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-PS-Z23E_2.jpg",
+        "filename": "BRK-PS-Z23E_2.jpg"
+    },
+    {
+        "faiss_id": 42,
+        "sku": "BRK-PS-Z23E",
+        "part_id": 15,
+        "name": "Z23 Evolution Sport Carbon-Fiber Ceramic Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-PS-Z23E_3.jpg",
+        "filename": "BRK-PS-Z23E_3.jpg"
+    },
+    {
+        "faiss_id": 43,
+        "sku": "BRK-PS-Z23E",
+        "part_id": 15,
+        "name": "Z23 Evolution Sport Carbon-Fiber Ceramic Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-PS-Z23E_4.jpg",
+        "filename": "BRK-PS-Z23E_4.jpg"
+    },
+    {
+        "faiss_id": 44,
+        "sku": "BRK-PS-Z23E",
+        "part_id": 15,
+        "name": "Z23 Evolution Sport Carbon-Fiber Ceramic Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-PS-Z23E_5.jpg",
+        "filename": "BRK-PS-Z23E_5.jpg"
+    },
+    {
+        "faiss_id": 45,
+        "sku": "BRK-WG-QS13",
+        "part_id": 14,
+        "name": "QuickStop Ceramic Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-WG-QS13_1.jpg",
+        "filename": "BRK-WG-QS13_1.jpg"
+    },
+    {
+        "faiss_id": 46,
+        "sku": "BRK-WG-QS13",
+        "part_id": 14,
+        "name": "QuickStop Ceramic Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-WG-QS13_2.jpg",
+        "filename": "BRK-WG-QS13_2.jpg"
+    },
+    {
+        "faiss_id": 47,
+        "sku": "BRK-WG-QS13",
+        "part_id": 14,
+        "name": "QuickStop Ceramic Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-WG-QS13_3.jpg",
+        "filename": "BRK-WG-QS13_3.jpg"
+    },
+    {
+        "faiss_id": 48,
+        "sku": "BRK-WG-QS13",
+        "part_id": 14,
+        "name": "QuickStop Ceramic Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-WG-QS13_4.jpg",
+        "filename": "BRK-WG-QS13_4.jpg"
+    },
+    {
+        "faiss_id": 49,
+        "sku": "BRK-WG-QS13",
+        "part_id": 14,
+        "name": "QuickStop Ceramic Brake Pads",
+        "category": "brake_pad",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\brake_pad\\BRK-WG-QS13_5.jpg",
+        "filename": "BRK-WG-QS13_5.jpg"
+    },
+    {
+        "faiss_id": 50,
+        "sku": "GSK-CH-VS505",
+        "part_id": 5,
+        "name": "Valve Cover Gasket Set",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-CH-VS505_1.jpg",
+        "filename": "GSK-CH-VS505_1.jpg"
+    },
+    {
+        "faiss_id": 51,
+        "sku": "GSK-CH-VS505",
+        "part_id": 5,
+        "name": "Valve Cover Gasket Set",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-CH-VS505_2.jpg",
+        "filename": "GSK-CH-VS505_2.jpg"
+    },
+    {
+        "faiss_id": 52,
+        "sku": "GSK-CH-VS505",
+        "part_id": 5,
+        "name": "Valve Cover Gasket Set",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-CH-VS505_3.jpg",
+        "filename": "GSK-CH-VS505_3.jpg"
+    },
+    {
+        "faiss_id": 53,
+        "sku": "GSK-CH-VS505",
+        "part_id": 5,
+        "name": "Valve Cover Gasket Set",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-CH-VS505_4.jpg",
+        "filename": "GSK-CH-VS505_4.jpg"
+    },
+    {
+        "faiss_id": 54,
+        "sku": "GSK-CH-VS505",
+        "part_id": 5,
+        "name": "Valve Cover Gasket Set",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-CH-VS505_5.jpg",
+        "filename": "GSK-CH-VS505_5.jpg"
+    },
+    {
+        "faiss_id": 55,
+        "sku": "GSK-FD-MS970",
+        "part_id": 4,
+        "name": "Intake Manifold Gasket Set",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-FD-MS970_1.jpg",
+        "filename": "GSK-FD-MS970_1.jpg"
+    },
+    {
+        "faiss_id": 56,
+        "sku": "GSK-FD-MS970",
+        "part_id": 4,
+        "name": "Intake Manifold Gasket Set",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-FD-MS970_2.jpg",
+        "filename": "GSK-FD-MS970_2.jpg"
+    },
+    {
+        "faiss_id": 57,
+        "sku": "GSK-FD-MS970",
+        "part_id": 4,
+        "name": "Intake Manifold Gasket Set",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-FD-MS970_3.jpg",
+        "filename": "GSK-FD-MS970_3.jpg"
+    },
+    {
+        "faiss_id": 58,
+        "sku": "GSK-FD-MS970",
+        "part_id": 4,
+        "name": "Intake Manifold Gasket Set",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-FD-MS970_4.jpg",
+        "filename": "GSK-FD-MS970_4.jpg"
+    },
+    {
+        "faiss_id": 59,
+        "sku": "GSK-FD-MS970",
+        "part_id": 4,
+        "name": "Intake Manifold Gasket Set",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-FD-MS970_5.jpg",
+        "filename": "GSK-FD-MS970_5.jpg"
+    },
+    {
+        "faiss_id": 60,
+        "sku": "GSK-HD-12030",
+        "part_id": 2,
+        "name": "Valve Cover Gasket Set",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-HD-12030_1.jpg",
+        "filename": "GSK-HD-12030_1.jpg"
+    },
+    {
+        "faiss_id": 61,
+        "sku": "GSK-HD-12030",
+        "part_id": 2,
+        "name": "Valve Cover Gasket Set",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-HD-12030_2.jpg",
+        "filename": "GSK-HD-12030_2.jpg"
+    },
+    {
+        "faiss_id": 62,
+        "sku": "GSK-HD-12030",
+        "part_id": 2,
+        "name": "Valve Cover Gasket Set",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-HD-12030_3.jpg",
+        "filename": "GSK-HD-12030_3.jpg"
+    },
+    {
+        "faiss_id": 63,
+        "sku": "GSK-HD-12030",
+        "part_id": 2,
+        "name": "Valve Cover Gasket Set",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-HD-12030_4.jpg",
+        "filename": "GSK-HD-12030_4.jpg"
+    },
+    {
+        "faiss_id": 64,
+        "sku": "GSK-HD-12030",
+        "part_id": 2,
+        "name": "Valve Cover Gasket Set",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-HD-12030_5.jpg",
+        "filename": "GSK-HD-12030_5.jpg"
+    },
+    {
+        "faiss_id": 65,
+        "sku": "GSK-SB-11044",
+        "part_id": 3,
+        "name": "Cylinder Head Gasket",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-SB-11044_1.jpg",
+        "filename": "GSK-SB-11044_1.jpg"
+    },
+    {
+        "faiss_id": 66,
+        "sku": "GSK-SB-11044",
+        "part_id": 3,
+        "name": "Cylinder Head Gasket",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-SB-11044_2.jpg",
+        "filename": "GSK-SB-11044_2.jpg"
+    },
+    {
+        "faiss_id": 67,
+        "sku": "GSK-SB-11044",
+        "part_id": 3,
+        "name": "Cylinder Head Gasket",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-SB-11044_3.jpg",
+        "filename": "GSK-SB-11044_3.jpg"
+    },
+    {
+        "faiss_id": 68,
+        "sku": "GSK-SB-11044",
+        "part_id": 3,
+        "name": "Cylinder Head Gasket",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-SB-11044_4.jpg",
+        "filename": "GSK-SB-11044_4.jpg"
+    },
+    {
+        "faiss_id": 69,
+        "sku": "GSK-SB-11044",
+        "part_id": 3,
+        "name": "Cylinder Head Gasket",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-SB-11044_5.jpg",
+        "filename": "GSK-SB-11044_5.jpg"
+    },
+    {
+        "faiss_id": 70,
+        "sku": "GSK-TY-11213",
+        "part_id": 1,
+        "name": "Valve Cover Gasket",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-TY-11213_1.jpg",
+        "filename": "GSK-TY-11213_1.jpg"
+    },
+    {
+        "faiss_id": 71,
+        "sku": "GSK-TY-11213",
+        "part_id": 1,
+        "name": "Valve Cover Gasket",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-TY-11213_2.jpg",
+        "filename": "GSK-TY-11213_2.jpg"
+    },
+    {
+        "faiss_id": 72,
+        "sku": "GSK-TY-11213",
+        "part_id": 1,
+        "name": "Valve Cover Gasket",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-TY-11213_3.jpg",
+        "filename": "GSK-TY-11213_3.jpg"
+    },
+    {
+        "faiss_id": 73,
+        "sku": "GSK-TY-11213",
+        "part_id": 1,
+        "name": "Valve Cover Gasket",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-TY-11213_4.jpg",
+        "filename": "GSK-TY-11213_4.jpg"
+    },
+    {
+        "faiss_id": 74,
+        "sku": "GSK-TY-11213",
+        "part_id": 1,
+        "name": "Valve Cover Gasket",
+        "category": "gasket",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\gasket\\GSK-TY-11213_5.jpg",
+        "filename": "GSK-TY-11213_5.jpg"
+    },
+    {
+        "faiss_id": 75,
+        "sku": "FIL-BS-3330",
+        "part_id": 8,
+        "name": "Premium Filtech Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-BS-3330_1.jpg",
+        "filename": "FIL-BS-3330_1.jpg"
+    },
+    {
+        "faiss_id": 76,
+        "sku": "FIL-BS-3330",
+        "part_id": 8,
+        "name": "Premium Filtech Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-BS-3330_2.jpg",
+        "filename": "FIL-BS-3330_2.jpg"
+    },
+    {
+        "faiss_id": 77,
+        "sku": "FIL-BS-3330",
+        "part_id": 8,
+        "name": "Premium Filtech Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-BS-3330_3.jpg",
+        "filename": "FIL-BS-3330_3.jpg"
+    },
+    {
+        "faiss_id": 78,
+        "sku": "FIL-BS-3330",
+        "part_id": 8,
+        "name": "Premium Filtech Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-BS-3330_4.jpg",
+        "filename": "FIL-BS-3330_4.jpg"
+    },
+    {
+        "faiss_id": 79,
+        "sku": "FIL-BS-3330",
+        "part_id": 8,
+        "name": "Premium Filtech Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-BS-3330_5.jpg",
+        "filename": "FIL-BS-3330_5.jpg"
+    },
+    {
+        "faiss_id": 80,
+        "sku": "FIL-FR-7317",
+        "part_id": 7,
+        "name": "Extra Guard Spin-On Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-FR-7317_1.jpg",
+        "filename": "FIL-FR-7317_1.jpg"
+    },
+    {
+        "faiss_id": 81,
+        "sku": "FIL-FR-7317",
+        "part_id": 7,
+        "name": "Extra Guard Spin-On Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-FR-7317_2.jpg",
+        "filename": "FIL-FR-7317_2.jpg"
+    },
+    {
+        "faiss_id": 82,
+        "sku": "FIL-FR-7317",
+        "part_id": 7,
+        "name": "Extra Guard Spin-On Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-FR-7317_3.jpg",
+        "filename": "FIL-FR-7317_3.jpg"
+    },
+    {
+        "faiss_id": 83,
+        "sku": "FIL-FR-7317",
+        "part_id": 7,
+        "name": "Extra Guard Spin-On Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-FR-7317_4.jpg",
+        "filename": "FIL-FR-7317_4.jpg"
+    },
+    {
+        "faiss_id": 84,
+        "sku": "FIL-FR-7317",
+        "part_id": 7,
+        "name": "Extra Guard Spin-On Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-FR-7317_5.jpg",
+        "filename": "FIL-FR-7317_5.jpg"
+    },
+    {
+        "faiss_id": 85,
+        "sku": "FIL-M1-110A",
+        "part_id": 6,
+        "name": "Extended Performance Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-M1-110A_1.jpg",
+        "filename": "FIL-M1-110A_1.jpg"
+    },
+    {
+        "faiss_id": 86,
+        "sku": "FIL-M1-110A",
+        "part_id": 6,
+        "name": "Extended Performance Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-M1-110A_2.jpg",
+        "filename": "FIL-M1-110A_2.jpg"
+    },
+    {
+        "faiss_id": 87,
+        "sku": "FIL-M1-110A",
+        "part_id": 6,
+        "name": "Extended Performance Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-M1-110A_3.jpg",
+        "filename": "FIL-M1-110A_3.jpg"
+    },
+    {
+        "faiss_id": 88,
+        "sku": "FIL-M1-110A",
+        "part_id": 6,
+        "name": "Extended Performance Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-M1-110A_4.jpg",
+        "filename": "FIL-M1-110A_4.jpg"
+    },
+    {
+        "faiss_id": 89,
+        "sku": "FIL-M1-110A",
+        "part_id": 6,
+        "name": "Extended Performance Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-M1-110A_5.jpg",
+        "filename": "FIL-M1-110A_5.jpg"
+    },
+    {
+        "faiss_id": 90,
+        "sku": "FIL-RP-1028",
+        "part_id": 10,
+        "name": "Extended Life Synthetic Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-RP-1028_1.jpg",
+        "filename": "FIL-RP-1028_1.jpg"
+    },
+    {
+        "faiss_id": 91,
+        "sku": "FIL-RP-1028",
+        "part_id": 10,
+        "name": "Extended Life Synthetic Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-RP-1028_2.jpg",
+        "filename": "FIL-RP-1028_2.jpg"
+    },
+    {
+        "faiss_id": 92,
+        "sku": "FIL-RP-1028",
+        "part_id": 10,
+        "name": "Extended Life Synthetic Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-RP-1028_3.jpg",
+        "filename": "FIL-RP-1028_3.jpg"
+    },
+    {
+        "faiss_id": 93,
+        "sku": "FIL-RP-1028",
+        "part_id": 10,
+        "name": "Extended Life Synthetic Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-RP-1028_4.jpg",
+        "filename": "FIL-RP-1028_4.jpg"
+    },
+    {
+        "faiss_id": 94,
+        "sku": "FIL-RP-1028",
+        "part_id": 10,
+        "name": "Extended Life Synthetic Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-RP-1028_5.jpg",
+        "filename": "FIL-RP-1028_5.jpg"
+    },
+    {
+        "faiss_id": 95,
+        "sku": "FIL-WX-5134",
+        "part_id": 9,
+        "name": "Wix Premium Spin-On Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-WX-5134_1.jpg",
+        "filename": "FIL-WX-5134_1.jpg"
+    },
+    {
+        "faiss_id": 96,
+        "sku": "FIL-WX-5134",
+        "part_id": 9,
+        "name": "Wix Premium Spin-On Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-WX-5134_2.jpg",
+        "filename": "FIL-WX-5134_2.jpg"
+    },
+    {
+        "faiss_id": 97,
+        "sku": "FIL-WX-5134",
+        "part_id": 9,
+        "name": "Wix Premium Spin-On Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-WX-5134_3.jpg",
+        "filename": "FIL-WX-5134_3.jpg"
+    },
+    {
+        "faiss_id": 98,
+        "sku": "FIL-WX-5134",
+        "part_id": 9,
+        "name": "Wix Premium Spin-On Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-WX-5134_4.jpg",
+        "filename": "FIL-WX-5134_4.jpg"
+    },
+    {
+        "faiss_id": 99,
+        "sku": "FIL-WX-5134",
+        "part_id": 9,
+        "name": "Wix Premium Spin-On Oil Filter",
+        "category": "oil_filter",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\oil_filter\\FIL-WX-5134_5.jpg",
+        "filename": "FIL-WX-5134_5.jpg"
+    },
+    {
+        "faiss_id": 100,
+        "sku": "SPK-BS-FR7K",
+        "part_id": 23,
+        "name": "Double Iridium Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-BS-FR7K_1.jpg",
+        "filename": "SPK-BS-FR7K_1.jpg"
+    },
+    {
+        "faiss_id": 101,
+        "sku": "SPK-BS-FR7K",
+        "part_id": 23,
+        "name": "Double Iridium Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-BS-FR7K_2.jpg",
+        "filename": "SPK-BS-FR7K_2.jpg"
+    },
+    {
+        "faiss_id": 102,
+        "sku": "SPK-BS-FR7K",
+        "part_id": 23,
+        "name": "Double Iridium Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-BS-FR7K_3.jpg",
+        "filename": "SPK-BS-FR7K_3.jpg"
+    },
+    {
+        "faiss_id": 103,
+        "sku": "SPK-BS-FR7K",
+        "part_id": 23,
+        "name": "Double Iridium Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-BS-FR7K_4.jpg",
+        "filename": "SPK-BS-FR7K_4.jpg"
+    },
+    {
+        "faiss_id": 104,
+        "sku": "SPK-BS-FR7K",
+        "part_id": 23,
+        "name": "Double Iridium Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-BS-FR7K_5.jpg",
+        "filename": "SPK-BS-FR7K_5.jpg"
+    },
+    {
+        "faiss_id": 105,
+        "sku": "SPK-CH-9001",
+        "part_id": 25,
+        "name": "Champion Iridium Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-CH-9001_1.jpg",
+        "filename": "SPK-CH-9001_1.jpg"
+    },
+    {
+        "faiss_id": 106,
+        "sku": "SPK-CH-9001",
+        "part_id": 25,
+        "name": "Champion Iridium Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-CH-9001_2.jpg",
+        "filename": "SPK-CH-9001_2.jpg"
+    },
+    {
+        "faiss_id": 107,
+        "sku": "SPK-CH-9001",
+        "part_id": 25,
+        "name": "Champion Iridium Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-CH-9001_3.jpg",
+        "filename": "SPK-CH-9001_3.jpg"
+    },
+    {
+        "faiss_id": 108,
+        "sku": "SPK-CH-9001",
+        "part_id": 25,
+        "name": "Champion Iridium Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-CH-9001_4.jpg",
+        "filename": "SPK-CH-9001_4.jpg"
+    },
+    {
+        "faiss_id": 109,
+        "sku": "SPK-CH-9001",
+        "part_id": 25,
+        "name": "Champion Iridium Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-CH-9001_5.jpg",
+        "filename": "SPK-CH-9001_5.jpg"
+    },
+    {
+        "faiss_id": 110,
+        "sku": "SPK-DN-IK20",
+        "part_id": 22,
+        "name": "Iridium Power Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-DN-IK20_1.jpg",
+        "filename": "SPK-DN-IK20_1.jpg"
+    },
+    {
+        "faiss_id": 111,
+        "sku": "SPK-DN-IK20",
+        "part_id": 22,
+        "name": "Iridium Power Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-DN-IK20_2.jpg",
+        "filename": "SPK-DN-IK20_2.jpg"
+    },
+    {
+        "faiss_id": 112,
+        "sku": "SPK-DN-IK20",
+        "part_id": 22,
+        "name": "Iridium Power Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-DN-IK20_3.jpg",
+        "filename": "SPK-DN-IK20_3.jpg"
+    },
+    {
+        "faiss_id": 113,
+        "sku": "SPK-DN-IK20",
+        "part_id": 22,
+        "name": "Iridium Power Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-DN-IK20_4.jpg",
+        "filename": "SPK-DN-IK20_4.jpg"
+    },
+    {
+        "faiss_id": 114,
+        "sku": "SPK-DN-IK20",
+        "part_id": 22,
+        "name": "Iridium Power Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-DN-IK20_5.jpg",
+        "filename": "SPK-DN-IK20_5.jpg"
+    },
+    {
+        "faiss_id": 115,
+        "sku": "SPK-MC-SP54",
+        "part_id": 24,
+        "name": "Motorcraft Double Platinum Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-MC-SP54_1.jpg",
+        "filename": "SPK-MC-SP54_1.jpg"
+    },
+    {
+        "faiss_id": 116,
+        "sku": "SPK-MC-SP54",
+        "part_id": 24,
+        "name": "Motorcraft Double Platinum Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-MC-SP54_2.jpg",
+        "filename": "SPK-MC-SP54_2.jpg"
+    },
+    {
+        "faiss_id": 117,
+        "sku": "SPK-MC-SP54",
+        "part_id": 24,
+        "name": "Motorcraft Double Platinum Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-MC-SP54_3.jpg",
+        "filename": "SPK-MC-SP54_3.jpg"
+    },
+    {
+        "faiss_id": 118,
+        "sku": "SPK-MC-SP54",
+        "part_id": 24,
+        "name": "Motorcraft Double Platinum Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-MC-SP54_4.jpg",
+        "filename": "SPK-MC-SP54_4.jpg"
+    },
+    {
+        "faiss_id": 119,
+        "sku": "SPK-MC-SP54",
+        "part_id": 24,
+        "name": "Motorcraft Double Platinum Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-MC-SP54_5.jpg",
+        "filename": "SPK-MC-SP54_5.jpg"
+    },
+    {
+        "faiss_id": 120,
+        "sku": "SPK-NG-LFR6",
+        "part_id": 21,
+        "name": "Laser Iridium Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-NG-LFR6_1.jpg",
+        "filename": "SPK-NG-LFR6_1.jpg"
+    },
+    {
+        "faiss_id": 121,
+        "sku": "SPK-NG-LFR6",
+        "part_id": 21,
+        "name": "Laser Iridium Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-NG-LFR6_2.jpg",
+        "filename": "SPK-NG-LFR6_2.jpg"
+    },
+    {
+        "faiss_id": 122,
+        "sku": "SPK-NG-LFR6",
+        "part_id": 21,
+        "name": "Laser Iridium Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-NG-LFR6_3.jpg",
+        "filename": "SPK-NG-LFR6_3.jpg"
+    },
+    {
+        "faiss_id": 123,
+        "sku": "SPK-NG-LFR6",
+        "part_id": 21,
+        "name": "Laser Iridium Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-NG-LFR6_4.jpg",
+        "filename": "SPK-NG-LFR6_4.jpg"
+    },
+    {
+        "faiss_id": 124,
+        "sku": "SPK-NG-LFR6",
+        "part_id": 21,
+        "name": "Laser Iridium Spark Plug",
+        "category": "spark_plug",
+        "image_path": "C:\\Users\\harsh.bohra\\Desktop\\version3\\dataset\\spark_plug\\SPK-NG-LFR6_5.jpg",
+        "filename": "SPK-NG-LFR6_5.jpg"
+    }
+]
